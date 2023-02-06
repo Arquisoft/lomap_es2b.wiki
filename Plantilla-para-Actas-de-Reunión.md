@@ -8,7 +8,7 @@ dd/mm/aaaa - hh/mm\
 \* [x] Hugo Roberto Pulido Pensado - UO282823\
 \* [x] Javier González Velázquez - UO276803\
 \## Revisión tareas reuniones anteriores\
-\* Se han realizado todas las tareas previstas\
+\* Apartado 1\
 \## Decisiones tomadas\
 \* Apartado 1\
 \* Apartado 2\
