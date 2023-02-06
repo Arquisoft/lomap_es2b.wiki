@@ -14,5 +14,5 @@ dd/mm/aaaa - hh/mm\
 \* Apartado 2\
 \## Trabajo para la próxima sesión
 \* Apartado 1\
-\    * Subapartado 1 (\[Issue #n]\(https://github.com/Arquisoft/lomap_es2b/issues/n)) (Los subapartados se crean con 4 espacios o 1 tab)\
+\* Subapartado 1 (\[Issue #n]\(https://github.com/Arquisoft/lomap_es2b/issues/n)) (Los subapartados se crean con 4 espacios o 1 tab)\
 \* Apartado 2
