@@ -8,4 +8,6 @@
  * [Reunión 06/02/2023](https://github.com/Arquisoft/lomap_es2b/wiki/ACTA-02-(06-02-2023))
  * [Reunión 13/02/2023](https://github.com/Arquisoft/lomap_es2b/wiki/ACTA-03-(13-02-2023))
 
-## Decisiones arquitectónicas
+## Registro de Decisiones Arquitectónicas (RDA)
+
+ * [RDA #0: Plantilla](https://github.com/Arquisoft/lomap_es2b/wiki/RDA-%230:-Plantilla)
