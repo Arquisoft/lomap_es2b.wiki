@@ -1,4 +1,4 @@
-#Title
+# Título
 
 ## Status
 Estado de la decisión: Propuesta, aceptada, descartada o reemplazada
