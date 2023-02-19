@@ -19,3 +19,4 @@
  * [RDA #2: Lenguaje de programación para el proyecto](https://github.com/Arquisoft/lomap_es2b/wiki/RDA-%232:-Lenguaje-com%C3%BAn-para-el-proyecto)
  * [RDA #3: Framework para Backend](https://github.com/Arquisoft/lomap_es2b/wiki/RDA-%233:-Framework-para-Backend)
  * [RDA #4: Librería para Frontend](https://github.com/Arquisoft/lomap_es2b/wiki/RDA-%234:-Librar%C3%ADa-para-Frontend)
+ * [RDA #5: Almacén de datos descentralizado](https://github.com/Arquisoft/lomap_es2b/wiki/RDA-%235:-Almac%C3%A9n-de-datos-descentralizado)
