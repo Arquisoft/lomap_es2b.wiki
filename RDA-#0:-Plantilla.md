@@ -12,6 +12,6 @@ Que problema nos motiva a tomar esta decisión
 Cuál es la decisión tomada
 > Qué decidimos
 
-#Consecuencias
+## Consecuencias
 Que se hace más fácil o más difícil tras esta decisión
 > Repercusiones del proyecto
