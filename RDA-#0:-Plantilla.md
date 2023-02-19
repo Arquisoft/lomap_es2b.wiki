@@ -1,6 +1,6 @@
 # Título
 
-## Status
+## Estado
 Estado de la decisión: Propuesta, aceptada, descartada o reemplazada
 > Normalmente siempre será aceptada excepto si estamos esperando a la respuesta de otros compañeros
 
