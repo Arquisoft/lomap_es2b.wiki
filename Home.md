@@ -18,3 +18,4 @@
  * [RDA #1: MongoDB](https://github.com/Arquisoft/lomap_es2b/wiki/RDA-%231:-MongoDB)
  * [RDA #2: Typescript](https://github.com/Arquisoft/lomap_es2b/wiki/RDA-%232:-Typescript)
  * [RDA #3: Framework para Backend](https://github.com/Arquisoft/lomap_es2b/wiki/RDA-%233:-Framework-para-Backend)
+ * [RDA #4: Librería para Frontend](https://github.com/Arquisoft/lomap_es2b/wiki/RDA-%234:-Librar%C3%ADa-para-Frontend)
