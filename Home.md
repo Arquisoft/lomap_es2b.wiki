@@ -11,3 +11,4 @@
 ## Registro de Decisiones Arquitectónicas (RDA)
 
  * [RDA #0: Plantilla](https://github.com/Arquisoft/lomap_es2b/wiki/RDA-%230:-Plantilla)
+ * [RDA #1: MongoDB](https://github.com/Arquisoft/lomap_es2b/wiki/RDA-%231:-MongoDB)
