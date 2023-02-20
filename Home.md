@@ -1,8 +1,12 @@
 # Wiki del proyecto LoMap del grupo L2b
 
 ***
-
-## Actas de Reunión
+## 🖥️Desarrolladores del proyecto:
+* Álvaro Davila Sampedro - UO284548 
+* Adrián Martínez Rodríguez - UO284163
+* Hugo Roberto Pulido Pensado - UO282823
+* Javier González Velázquez - UO276803
+## 📜Actas de Reunión:
 
 ### Reuniones de clase
  * [Reunión 30/01/2023](https://github.com/Arquisoft/lomap_es2b/wiki/ACTA-01-(30-01-2023))
@@ -12,7 +16,7 @@
 ### Reuniones extraordinarias
  * [Reunión EX 19/02/2023](https://github.com/Arquisoft/lomap_es2b/wiki/ACTA-EX-01-(19-02-2023))
 
-## Registro de Decisiones Arquitectónicas (RDA)
+## 🛠Registro de Decisiones Arquitectónicas (RDA):
 
  * [RDA #0: Plantilla](https://github.com/Arquisoft/lomap_es2b/wiki/RDA-%230:-Plantilla)
  * [RDA #1: Base de datos](https://github.com/Arquisoft/lomap_es2b/wiki/RDA-%231:-MongoDB)
