@@ -8,12 +8,12 @@
 * Javier González Velázquez - UO276803
 ## 📜Actas de Reunión:
 
-### Reuniones de clase
+### 📑Reuniones de clase
  * [Reunión 30/01/2023](https://github.com/Arquisoft/lomap_es2b/wiki/ACTA-01-(30-01-2023))
  * [Reunión 06/02/2023](https://github.com/Arquisoft/lomap_es2b/wiki/ACTA-02-(06-02-2023))
  * [Reunión 13/02/2023](https://github.com/Arquisoft/lomap_es2b/wiki/ACTA-03-(13-02-2023))
 
-### Reuniones extraordinarias
+### 💻Reuniones extraordinarias
  * [Reunión EX 19/02/2023](https://github.com/Arquisoft/lomap_es2b/wiki/ACTA-EX-01-(19-02-2023))
 
 ## 🛠Registro de Decisiones Arquitectónicas (RDA):
