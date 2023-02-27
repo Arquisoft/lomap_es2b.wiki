@@ -13,6 +13,7 @@
  * [Reunión 06/02/2023](https://github.com/Arquisoft/lomap_es2b/wiki/ACTA-02-(06-02-2023))
  * [Reunión 13/02/2023](https://github.com/Arquisoft/lomap_es2b/wiki/ACTA-03-(13-02-2023))
  * [Reunión 20/02/2023](https://github.com/Arquisoft/lomap_es2b/wiki/Acta-04-(20-02-2023))
+ * [Reunión 27/02/2023](https://github.com/Arquisoft/lomap_es2b/wiki/Acta-05-(27-02-2023))
 
 ### 💻Reuniones extraordinarias
  * [Reunión EX 19/02/2023](https://github.com/Arquisoft/lomap_es2b/wiki/ACTA-EX-01-(19-02-2023))
