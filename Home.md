@@ -26,6 +26,7 @@
  * [Reunión EX 02/03/2023](https://github.com/Arquisoft/lomap_es2b/wiki/ACTA-EX-04-(02-03-2023))
  * [Reunión EX 10/03/2023](https://github.com/Arquisoft/lomap_es2b/wiki/ACTA-EX-05-(10-03-2023))
  * [Reunión EX 28/03/2023](https://github.com/Arquisoft/lomap_es2b/wiki/ACTA-EX-06-(28-03-2023))
+ * [Reunión EX 04/04/2023](https://github.com/Arquisoft/lomap_es2b/wiki/ACTA-EX-07-(04-04-2023))
 ## 🛠Registro de Decisiones Arquitectónicas (RDA):
 
  * [RDA #0: Plantilla](https://github.com/Arquisoft/lomap_es2b/wiki/RDA-%230:-Plantilla)
