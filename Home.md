@@ -35,7 +35,7 @@
 ## 🛠Registro de Decisiones Arquitectónicas (RDA):
 
  * [RDA #0: Plantilla](https://github.com/Arquisoft/lomap_es2b/wiki/RDA-%230:-Plantilla)
- * [RDA #1: Base de datos](https://github.com/Arquisoft/lomap_es2b/wiki/RDA-%231:-MongoDB)
+ * [~RDA #1: Base de datos~](https://github.com/Arquisoft/lomap_es2b/wiki/RDA-%231:-MongoDB-(Descartado))
  * [RDA #2: Lenguaje de programación para el proyecto](https://github.com/Arquisoft/lomap_es2b/wiki/RDA-%232:-Lenguaje-com%C3%BAn-para-el-proyecto)
  * [RDA #3: Framework para Backend](https://github.com/Arquisoft/lomap_es2b/wiki/RDA-%233:-Framework-para-Backend)
  * [RDA #4: Librería para Frontend](https://github.com/Arquisoft/lomap_es2b/wiki/RDA-%234:-Librar%C3%ADa-para-Frontend)
